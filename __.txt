@@ -1,0 +1,11 @@
+# غياث بيلدر (Ghayath Builder) - صانع التطبيقات الشامل
+
+## محتويات الحزمة:
+1. `GhayathBuilder/index.html`: الواجهة الكاملة لتطبيقك بالعربية وبنفس أسلوب تصميم OonaBuilder (Material 3 Dark + الفيروزي).
+2. `github-workflow/.github/workflows/build.yml`: ملف مصنع البناء السحابي المجاني الذي يبني ملفات APK من جميع اللغات (HTML/CSS/JS, Kotlin, Java, Flutter, React) ومن أي ملف مضغوط ZIP ترفعه.
+
+## خطوات التشغيل السريعة:
+1. أنشئ مستودعاً جديداً على حسابك في GitHub (مثلاً `ghayath-apk-factory`) وارفع بداخله مجلد `.github/workflows/build.yml`.
+2. غلّف ملف `index.html` إلى APK عبر WebIntoApp أو Apache Cordova وثبّته على هاتفك.
+3. افتح التطبيق على هاتفك -> تبويب **الإعدادات** -> أدخل مفتاح Gemini API المجاني وبيانات مستودع GitHub.
+4. ابدأ بتوليد أي تطبيق أو استورد أي مشروع مضغوط ZIP واضغط **بناء ملف APK الآن**.
